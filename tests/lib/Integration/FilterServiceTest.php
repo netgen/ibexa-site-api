@@ -123,7 +123,7 @@ final class FilterServiceTest extends BaseTest
 
         $searchResult = $filterService->filterContent(
             new Query([
-                'filter' => new ContentId(52),
+                'filter' => new ContentId(58),
             ]),
         );
 
@@ -229,7 +229,7 @@ final class FilterServiceTest extends BaseTest
 
         $searchResult = $filterService->filterLocations(
             new LocationQuery([
-                'filter' => new ContentId(52),
+                'filter' => new ContentId(58),
             ]),
         );
 

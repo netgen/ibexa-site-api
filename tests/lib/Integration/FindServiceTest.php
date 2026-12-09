@@ -125,7 +125,7 @@ final class FindServiceTest extends BaseTest
 
         $searchResult = $findService->findContent(
             new Query([
-                'filter' => new ContentId(52),
+                'filter' => new ContentId(58),
             ]),
         );
 
@@ -231,7 +231,7 @@ final class FindServiceTest extends BaseTest
 
         $searchResult = $findService->findLocations(
             new LocationQuery([
-                'filter' => new ContentId(52),
+                'filter' => new ContentId(58),
             ]),
         );
 

@@ -130,7 +130,7 @@ final class LoadServiceTest extends BaseTest
 
         $loadService = $this->getSite()->getLoadService();
 
-        $loadService->loadContent(52);
+        $loadService->loadContent(58);
     }
 
     /**
@@ -243,7 +243,7 @@ final class LoadServiceTest extends BaseTest
 
         $loadService = $this->getSite()->getLoadService();
 
-        $loadService->loadContentByRemoteId('27437f3547db19cf81a33c92578b2c89');
+        $loadService->loadContentByRemoteId('f8cc7a4cf8a964a1a0ea6666f5da7d0d');
     }
 
     /**
@@ -333,7 +333,7 @@ final class LoadServiceTest extends BaseTest
 
         $loadService = $this->getSite()->getLoadService();
 
-        $loadService->loadLocation(54);
+        $loadService->loadLocation(60);
     }
 
     /**
@@ -423,6 +423,6 @@ final class LoadServiceTest extends BaseTest
 
         $loadService = $this->getSite()->getLoadService();
 
-        $loadService->loadLocationByRemoteId('fa9f3cff9cf90ecfae335718dcbddfe2');
+        $loadService->loadLocationByRemoteId('86bf306624668ee9b8b979b0d56f7e0d');
     }
 }

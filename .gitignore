@@ -5,4 +5,5 @@ composer.lock
 docs/_build
 docs/.virtualenv
 .phpunit.result.cache
+.phpunit.cache/
 studio.json
