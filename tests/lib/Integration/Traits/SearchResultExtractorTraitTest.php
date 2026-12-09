@@ -44,7 +44,7 @@ final class SearchResultExtractorTraitTest extends BaseTestCase
 
     public function testItExtractsValuesFromEmptyLocationSearchResult(): void
     {
-        $locationIds = [54];
+        $locationIds = [60];
         $findService = $this->getSite()->getFindService();
         $query = new LocationQuery(
             [
@@ -81,7 +81,7 @@ final class SearchResultExtractorTraitTest extends BaseTestCase
 
     public function testItExtractsValuesFromEmptyContentSearchResult(): void
     {
-        $contentIds = [52];
+        $contentIds = [58];
         $findService = $this->getSite()->getFindService();
         $query = new Query(
             [
@@ -120,7 +120,7 @@ final class SearchResultExtractorTraitTest extends BaseTestCase
 
     public function testItExtractsContentItemsFromEmptyContentSearchResult(): void
     {
-        $contentIds = [52];
+        $contentIds = [58];
         $findService = $this->getSite()->getFindService();
         $query = new Query(
             [
@@ -159,7 +159,7 @@ final class SearchResultExtractorTraitTest extends BaseTestCase
 
     public function testItExtractsLocationsFromEmptyLocationSearchResult(): void
     {
-        $locationIds = [54];
+        $locationIds = [60];
         $findService = $this->getSite()->getFindService();
         $query = new LocationQuery(
             [

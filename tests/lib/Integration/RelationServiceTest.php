@@ -88,7 +88,7 @@ final class RelationServiceTest extends BaseTestCase
         $relationService = $this->getSite()->getRelationService();
         $loadService = $this->getSite()->getLoadService();
         $testSiteContent = $loadService->loadContent($testApiContent->id);
-        $contentItems = $relationService->loadFieldRelations($testSiteContent, $identifier, ['feedback_form'], 1);
+        $contentItems = $relationService->loadFieldRelations($testSiteContent, $identifier, ['common_ini_settings'], 1);
 
         self::assertCount(1, $contentItems);
 
@@ -176,7 +176,7 @@ final class RelationServiceTest extends BaseTestCase
         $relationService = $this->getSite()->getRelationService();
         $loadService = $this->getSite()->getLoadService();
         $testSiteContent = $loadService->loadContent($testApiContent->id);
-        $locations = $relationService->loadFieldRelationLocations($testSiteContent, $identifier, ['feedback_form'], 1);
+        $locations = $relationService->loadFieldRelationLocations($testSiteContent, $identifier, ['common_ini_settings'], 1);
 
         self::assertCount(1, $locations);
 
@@ -203,7 +203,7 @@ final class RelationServiceTest extends BaseTestCase
         $contentService = $repository->getContentService();
         $languageCode = 'eng-GB';
         $relationId = 57;
-        $relationIds = [57, 58];
+        $relationIds = [57, 52];
         $fieldDefinitionIdentifier = 'relation';
 
         $contentTypeGroup = $contentTypeService->loadContentTypeGroup(1);

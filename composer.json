@@ -12,7 +12,7 @@
     "require": {
         "php": ">=8.3",
         "ext-dom": "*",
-        "ibexa/core": "^5.0",
+        "ibexa/core": "^5.0.11",
         "ibexa/http-cache": "^5.0",
         "ibexa/fieldtype-richtext": "^5.0",
         "netgen/ibexa-search-extra": "^4.0",
